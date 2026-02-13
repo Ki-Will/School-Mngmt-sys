@@ -6,7 +6,6 @@
 hs_err_pid*
 
 # IDE directories
-.vscode/
 .idea/
 .classpath
 .project
@@ -24,3 +23,5 @@ buildNumber.properties
 .mvn/timing.properties
 # https://maven.apache.org/wrapper/#usage-without-binary-jar
 .mvn/wrapper/maven-wrapper.jar
+config.bat
+node_modules
